@@ -1,5 +1,5 @@
 {
-  "name": "password-strength-checker",
+  "name": "devops68-password-strength",
   "version": "1.0.0",
   "description": "API to check password strength",
   "main": "index.js",
